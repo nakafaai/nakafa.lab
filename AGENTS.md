@@ -19,8 +19,13 @@ be reviewed by qualified clinicians.
 
 - Read the repo before changing it.
 - Prefer small, direct files over abstraction layers.
-- Keep Python files under 500 LOC. Move large static data into `scripts/manifests/`
-  and shared parsing/checking logic into `scripts/helpers/`.
+- Hand-written Python modules target 300 non-doc lines or less, with an
+  organization-wide hard limit of 500 non-doc lines (excluding generated
+  files). Before splitting a module, identify its Module, Interface,
+  Implementation, Seam, Depth, Leverage, and Locality, and decompose by real
+  capability into deep modules that pass the deletion test rather than cutting
+  files mechanically. Move large static data into `scripts/manifests/` and
+  shared parsing/checking logic into `scripts/helpers/`.
 - Keep writing skimmable. Avoid cleverness and avoid bloated generated text.
 - Write all repository-authored content in English. Conversations with the user
   may be Indonesian, but committed docs, notes, templates, scripts, comments,
